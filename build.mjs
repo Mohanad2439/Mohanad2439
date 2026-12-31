@@ -136,9 +136,9 @@ const logo = {
   csharp: 'M12 0L22.4 6V18L12 24L1.6 18V6Z',
   azure: 'M8.300 1.500H15L8 22.500H1.200ZM16.200 1.500L23 22.500H10.800L17 20.300L10.700 14.400H14.200L12.700 10.200Z',
 };
-const tools = [
-  ['csharp', C.violet, I, 'C#'], ['cplusplus', C.sky, I, 'C++'], ['php', C.amber, I, 'PHP'], ['javascript', C.coral, I, 'JAVASCRIPT'], ['mysql', C.green, P, 'MYSQL'], ['postgresql', '#3d4780', P, 'POSTGRESQL'],
-  ['mongodb', C.green, P, 'MONGODB'], ['supabase', C.amber, I, 'SUPABASE'], ['azure', '#3d4780', P, 'AZURE'], ['linux', C.sky, I, 'LINUX'], ['neovim', C.violet, I, 'NEOVIM'], ['git', C.coral, I, 'GIT'],
+const tools = [ // each container uses its tool's own colour
+  ['csharp', '#6a45b8', P, 'C#'], ['cplusplus', C.sky, I, 'C++'], ['php', '#9a94e6', I, 'PHP'], ['javascript', '#ffdc3d', I, 'JAVASCRIPT'], ['mysql', P, '#15608f', 'MYSQL'], ['postgresql', '#3b6a9c', P, 'POSTGRESQL'],
+  ['mongodb', '#12804f', P, 'MONGODB'], ['azure', '#2377d1', P, 'AZURE'], ['supabase', '#45d394', I, 'SUPABASE'], ['neovim', '#5fa8dc', I, 'NEOVIM'], ['linux', C.amber, I, 'LINUX'], ['git', C.coral, I, 'GIT'],
 ];
 for (const [file, col, ink, name] of tools) {
   const unit = text(name, 0, 0, 6, ink).w, h = Math.min(24, 136 / unit * 6), w = unit * h / 6;
