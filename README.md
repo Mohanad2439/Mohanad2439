@@ -25,7 +25,6 @@ I also work in logistics, coordinating imports and exports for a shipping compan
 
 ## The toolbox
 
-**Languages:** C#, C++, PHP, JavaScript<br>
-**Data and cloud:** MySQL, PostgreSQL, MongoDB ([skill badge](https://www.credly.com/badges/06208f17-01d9-44f1-994e-a6b0b3bb83cb)), Supabase, Azure<br>
-**Every day:** Fedora, Arch Linux, Neovim, Git<br>
-**Learning now:** React, Node.js, Lua, system design
+<p align="center"><img src="./assets/tool-csharp.svg" width="130" align="top" alt="C#"> <img src="./assets/tool-cplusplus.svg" width="130" align="top" alt="C++"> <img src="./assets/tool-php.svg" width="130" align="top" alt="PHP"> <img src="./assets/tool-javascript.svg" width="130" align="top" alt="JavaScript"> <img src="./assets/tool-mysql.svg" width="130" align="top" alt="MySQL"> <img src="./assets/tool-postgresql.svg" width="130" align="top" alt="PostgreSQL"> <img src="./assets/tool-mongodb.svg" width="130" align="top" alt="MongoDB"> <img src="./assets/tool-supabase.svg" width="130" align="top" alt="Supabase"> <img src="./assets/tool-azure.svg" width="130" align="top" alt="Azure"> <img src="./assets/tool-linux.svg" width="130" align="top" alt="Linux"> <img src="./assets/tool-neovim.svg" width="130" align="top" alt="Neovim"> <img src="./assets/tool-git.svg" width="130" align="top" alt="Git"></p>
+
+I also hold MongoDB's [MongoDB Basics skill badge](https://www.credly.com/badges/06208f17-01d9-44f1-994e-a6b0b3bb83cb).
