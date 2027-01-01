@@ -9,7 +9,7 @@ I'm a software developer in Riyadh with a background in computer engineering. I 
 
 I also work in logistics, coordinating imports and exports for a shipping company. So my projects come in containers.
 
-**[Tour my portfolio](https://mohanad2439.github.io/robo-portfolio/)** (you walk a robot through it), **[read my CV](https://github.com/Mohanad2439/robo-portfolio/blob/HEAD/Mohanad-Moawia-Resume.pdf)** or **[email me](mailto:mohannados80@gmail.com)**.
+**[Tour my portfolio](https://mohanad2439.github.io/robo-portfolio/)** (you walk a robot through it).
 
 ## The cargo
 
@@ -21,7 +21,6 @@ I also work in logistics, coordinating imports and exports for a shipping compan
 | [MCPharm](https://github.com/Mohanad2439/MC-Pharm) | An online pharmacy with product search, a cart and order confirmation. | PHP, MySQL, HTMX |
 | [Off-side Store](https://github.com/Mohanad2439/Off-side_Store) | A football jersey shop front. Totals update as you pick sizes and quantities. | HTML, CSS, JavaScript |
 | [Pixel Car Game](https://github.com/Mohanad2439/Pixel-Car-Game) | A top-view driving game for Windows. [Download it](https://github.com/Mohanad2439/Pixel-Car-Game/releases) and dodge traffic. | C#, Windows Forms |
-| [Dotfiles](https://github.com/Mohanad2439/dotfiles) | My Linux desktop: Hyprland, Neovim, Waybar, Rofi and Ghostty, mostly in cyan on black. | Lua, CSS |
 
 ## The toolbox
 
